@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayush Singh portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for an aspiring AI Product Manager. Visitors read illustrated case studies of three AI products, see the product process used, past experience and how to get in touch. Deep sea-blue tech look with glowing line illustrations of phones, a laptop and an AI core, like a product designer's or PM's personal site.">
+<meta name="claude:search" content="A personal portfolio website for an aspiring AI Product Manager. Visitors read illustrated case studies of four AI products, see the product process used, past experience and how to get in touch. Deep sea-blue tech look with glowing line illustrations of phones, a laptop and an AI core, like a product designer's or PM's personal site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -161,9 +161,9 @@ nav a:hover{color:var(--ink)}
 </style>
 <section class="facts band" aria-label="Key facts">
   <div class="wrap">
-    <div><strong>3</strong><span>AI products built: 2 live on the web, 1 running daily on my laptop</span></div>
+    <div><strong>4</strong><span>AI products built: 3 live on the web, 1 running daily on my laptop</span></div>
     <div><strong>12/12</strong><span>scored eval answers within ±1.5 of the expected human score</span></div>
-    <div><strong>0</strong><span>invented prices allowed: every number is checked against real data</span></div>
+    <div><strong>7/7</strong><span>lead verdicts correct after 3 rounds of testing, with 0 real buyers wrongly rejected</span></div>
     <div><strong>₹20L</strong><span>new annual revenue stream I identified and launched at Laundry Wheelz</span></div>
   </div>
 </section>
@@ -188,8 +188,8 @@ nav a:hover{color:var(--ink)}
 </style>
 <section id="projects" class="band">
   <div class="wrap">
-    <h2>Three AI products, from real problems to working software</h2>
-    <p class="lead">The two web apps follow the full product cycle: user research, personas, prioritisation, PRD, wireframes, a live app, AI evaluation, and fixes based on what testing revealed. The third is a personal AI agent that takes real actions on a computer.</p>
+    <h2>Four AI products, from real problems to working software</h2>
+    <p class="lead">The three web apps follow the full product cycle: user research, personas, prioritisation, PRD, wireframes, a live app, AI evaluation, and fixes based on what testing revealed. The fourth is a personal AI agent that takes real actions on a computer.</p>
     <div class="grid" id="cases"></div>
   </div>
 </section>
@@ -278,7 +278,7 @@ footer{background:var(--deep);padding:22px max(5vw,16px);font-size:14px;color:va
     </div>
   </div>
 </section>
-<footer>Ayush Singh · AI PM portfolio · All three are personal portfolio projects built on free tools.</footer>
+<footer>Ayush Singh · AI PM portfolio · All four are personal portfolio projects built on free tools.</footer>
 
 <script>
 {
@@ -306,6 +306,27 @@ footer{background:var(--deep);padding:22px max(5vw,16px);font-size:14px;color:va
       <g stroke="#9fe0ae" stroke-width="2" stroke-linecap="round">${Array.from({length:40},(_,i)=>{const x=10+i*15;return `<path d="M${x} 215v-${18+(i%4)*5}M${x} ${200-(i%3)*4}l6 -8"/>`}).join('')}</g>
       <g transform="translate(300 40)"><rect width="150" height="56" rx="14" fill="#0a2540" opacity=".92"/><text x="16" y="24" font-family="'Noto Sans Devanagari',sans-serif" font-size="12" fill="#a9c3dc">कल बारिश की संभावना</text><text x="16" y="44" font-family="'Noto Sans Devanagari',sans-serif" font-size="14" font-weight="700" fill="#ff5c8a">आज सिंचाई न करें</text></g>
     </svg>`,
+    leads: `<svg class="art" viewBox="0 0 1200 240" aria-hidden="true">
+      <defs><pattern id="grid4" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#123d66"/></pattern>
+      <linearGradient id="fl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#ff5c8a"/></linearGradient></defs>
+      <rect width="1200" height="240" fill="url(#grid4)"/>
+      <g font-family="Hanken Grotesk,sans-serif" font-size="14" fill="#f3f8ff">
+        <g transform="translate(50 28)"><rect width="250" height="38" rx="19" fill="#0f3054" stroke="#1f4a75"/><text x="18" y="24">“price?”</text></g>
+        <g transform="translate(80 82)"><rect width="330" height="38" rx="19" fill="#0f3054" stroke="#1f4a75"/><text x="18" y="24">“Need 2000 boxes, Lucknow, in 2 weeks”</text></g>
+        <g transform="translate(40 136)"><rect width="300" height="38" rx="19" fill="#0f3054" stroke="#1f4a75"/><text x="18" y="24">“I'm a student, send free samples”</text></g>
+        <g transform="translate(90 190)"><rect width="290" height="38" rx="19" fill="#0f3054" stroke="#1f4a75"/><text x="18" y="24">“5000 boxes monthly to Pune”</text></g>
+      </g>
+      <path d="M430 120 C500 120 520 120 560 120" stroke="url(#fl)" stroke-width="3" fill="none" stroke-dasharray="6 8"/>
+      <circle cx="610" cy="120" r="56" fill="#0a2540" stroke="#ff5c8a" stroke-width="3"/>
+      <circle cx="610" cy="120" r="36" fill="none" stroke="#8fd3ff" stroke-width="3"/>
+      <circle cx="610" cy="120" r="14" fill="#ff5c8a"/>
+      <path d="M662 120 C700 120 710 120 740 120" stroke="url(#fl)" stroke-width="3" fill="none" stroke-dasharray="6 8"/>
+      <g font-family="Hanken Grotesk,sans-serif" font-size="14" fill="#f3f8ff">
+        <g transform="translate(760 36)"><rect width="400" height="44" rx="12" fill="#0f3054" stroke="#22a55a"/><circle cx="22" cy="22" r="7" fill="#22a55a"/><text x="40" y="27"><tspan font-weight="700">Hot</tspan> · 2,000 pcs · Lucknow, in your area · ~Rs 30,000</text></g>
+        <g transform="translate(760 98)"><rect width="400" height="44" rx="12" fill="#0f3054" stroke="#e0a800"/><circle cx="22" cy="22" r="7" fill="#e0a800"/><text x="40" y="27"><tspan font-weight="700">Warm</tspan> · Pune is outside your delivery states</text></g>
+        <g transform="translate(760 160)"><rect width="400" height="44" rx="12" fill="#0f3054" stroke="#d9483b"/><circle cx="22" cy="22" r="7" fill="#d9483b"/><text x="40" y="27"><tspan font-weight="700">Cold</tspan> · student research, not a buyer</text></g>
+      </g>
+    </svg>`,
     jarvis: `<svg class="art" viewBox="0 0 1200 240" aria-hidden="true">
       <defs><radialGradient id="orb" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff"/><stop offset=".4" stop-color="#8fd3ff"/><stop offset="1" stop-color="#8fd3ff" stop-opacity="0"/></radialGradient>
       <pattern id="grid3" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#123d66"/></pattern></defs>
@@ -325,6 +346,28 @@ footer{background:var(--deep);padding:22px max(5vw,16px);font-size:14px;color:va
   };
 
   const cases = [
+    {
+      art: "leads",
+      wide: true,
+      name: "AI Lead Qualifier",
+      kind: "B2B · AI agent · Built from my IndiaMART experience",
+      quote: "Roughly 5 to 6 out of every 10 buyer enquiries were fake or not serious, and many real ones were too small. (what I saw managing seller accounts at IndiaMART)",
+      did: [
+        "Started with an auto-reply idea; my own field experience showed the real problem was lead quality, not reply speed, so I changed the product",
+        "Turned what separates real buyers from fake ones into written qualification rules: quantity, business details, timeline, delivery area and order size",
+        "Wrote the PRD with RICE prioritisation; key design choice: the AI reads messy English, Hindi and Hinglish messages, but code applies the seller's delivery and minimum-order rules",
+        "Built a live app: paste an enquiry or let the AI chat with the buyer, then get a ranked Hot / Warm / Cold list with a one-line reason and an overrule option"
+      ],
+      resultsTitle: "What testing showed",
+      results: [
+        "Accuracy on a 7-enquiry test set went from 5/7 to 6/7 to 7/7 over 3 rounds of testing and fixing, with 0 real buyers ever marked Cold",
+        "Product decision: price-only enquiries became Warm with a clear next step, because losing a real buyer costs more than one extra message",
+        "Found a regression (the AI judged the same student lead differently on a later run) and fixed it with a code check for clear fake signs",
+        "Guardrails: quantities or cities the buyer never wrote are removed, hidden instructions in buyer messages are ignored, and the AI never quotes prices"
+      ],
+      demo: "https://ayush-lead-qualifier.streamlit.app",
+      repo: "https://github.com/ayush-singh-pm/ai-lead-qualifier"
+    },
     {
       art: "coach",
       name: "AI Mock Interview Coach",
