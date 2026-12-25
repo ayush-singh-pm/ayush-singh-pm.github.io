@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ayush Singh portfolio</title>
-<meta name="claude:search" content="A personal portfolio website for an aspiring AI Product Manager. Visitors read illustrated case studies of four AI products, see the product process used, past experience and how to get in touch. Deep sea-blue tech look with glowing line illustrations of phones, a laptop and an AI core, like a product designer's or PM's personal site.">
+<meta name="claude:search" content="A personal portfolio website for an aspiring AI Product Manager. Visitors read illustrated case studies of four AI products and a SQL analytics case study, see the product process used, past experience and how to get in touch. Deep sea-blue tech look with glowing line illustrations of phones, a laptop and an AI core, like a product designer's or PM's personal site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&family=Noto+Sans+Devanagari:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -161,7 +161,7 @@ nav a:hover{color:var(--ink)}
 </style>
 <section class="facts band" aria-label="Key facts">
   <div class="wrap">
-    <div><strong>4</strong><span>AI products built: 3 live on the web, 1 running daily on my laptop</span></div>
+    <div><strong>5</strong><span>projects: 4 AI products (3 live on the web) and a SQL product analytics case study</span></div>
     <div><strong>12/12</strong><span>scored eval answers within ±1.5 of the expected human score</span></div>
     <div><strong>7/7</strong><span>lead verdicts correct after 3 rounds of testing, with 0 real buyers wrongly rejected</span></div>
     <div><strong>₹20L</strong><span>new annual revenue stream I identified and launched at Laundry Wheelz</span></div>
@@ -188,8 +188,8 @@ nav a:hover{color:var(--ink)}
 </style>
 <section id="projects" class="band">
   <div class="wrap">
-    <h2>Four AI products, from real problems to working software</h2>
-    <p class="lead">The three web apps follow the full product cycle: user research, personas, prioritisation, PRD, wireframes, a live app, AI evaluation, and fixes based on what testing revealed. The fourth is a personal AI agent that takes real actions on a computer.</p>
+    <h2>Five projects, from real problems to working software and data-backed decisions</h2>
+    <p class="lead">The three web apps follow the full product cycle: user research, personas, prioritisation, PRD, wireframes, a live app, AI evaluation, and fixes based on what testing revealed. The fourth is a personal AI agent that takes real actions on a computer, and the fifth is a SQL analytics case study on 4.3 million real-world store events.</p>
     <div class="grid" id="cases"></div>
   </div>
 </section>
@@ -201,7 +201,7 @@ nav a:hover{color:var(--ink)}
 .pill{display:inline-block;font-size:13px;font-weight:600;padding:5px 14px;border-radius:999px;background:rgba(255,92,138,.15);color:var(--pink)}
 </style>
 <section class="next band" style="padding-top:0" aria-label="Next project">
-  <div class="wrap"><div class="item"><span class="pill">Up next</span><div><h3>AI Sales Agent for small businesses</h3><p>An AI agent that answers customer questions, shares prices, captures leads and books appointments, built on my sales and B2B marketplace experience.</p></div></div></div>
+  <div class="wrap"><div class="item"><span class="pill">Up next</span><div><h3>AI Lead Qualifier v2: testing with real sellers</h3><p>Growing the test set from 7 to 30 tricky enquiries, testing the verdicts with 2–3 real small sellers, and planning a follow-up tracker so sellers can see which Hot leads became orders.</p></div></div></div>
 </section>
 
 <style>
@@ -278,7 +278,7 @@ footer{background:var(--deep);padding:22px max(5vw,16px);font-size:14px;color:va
     </div>
   </div>
 </section>
-<footer>Ayush Singh · AI PM portfolio · All four are personal portfolio projects built on free tools.</footer>
+<footer>Ayush Singh · AI PM portfolio · All five are personal portfolio projects built on free tools.</footer>
 
 <script>
 {
@@ -325,6 +325,30 @@ footer{background:var(--deep);padding:22px max(5vw,16px);font-size:14px;color:va
         <g transform="translate(760 36)"><rect width="400" height="44" rx="12" fill="#0f3054" stroke="#22a55a"/><circle cx="22" cy="22" r="7" fill="#22a55a"/><text x="40" y="27"><tspan font-weight="700">Hot</tspan> · 2,000 pcs · Lucknow, in your area · ~Rs 30,000</text></g>
         <g transform="translate(760 98)"><rect width="400" height="44" rx="12" fill="#0f3054" stroke="#e0a800"/><circle cx="22" cy="22" r="7" fill="#e0a800"/><text x="40" y="27"><tspan font-weight="700">Warm</tspan> · Pune is outside your delivery states</text></g>
         <g transform="translate(760 160)"><rect width="400" height="44" rx="12" fill="#0f3054" stroke="#d9483b"/><circle cx="22" cy="22" r="7" fill="#d9483b"/><text x="40" y="27"><tspan font-weight="700">Cold</tspan> · student research, not a buyer</text></g>
+      </g>
+    </svg>`,
+    analytics: `<svg class="art" viewBox="0 0 1200 240" aria-hidden="true">
+      <defs><pattern id="grid5" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#123d66"/></pattern></defs>
+      <rect width="1200" height="240" fill="url(#grid5)"/>
+      <g font-family="Hanken Grotesk,sans-serif" font-size="13" fill="#cfe6ff">
+        <text x="60" y="34" font-size="14" fill="#8fd3ff" font-weight="700">SELECT COUNT(DISTINCT user_pseudo_id) ... GROUP BY step</text>
+        <g transform="translate(60 52)">
+          <rect width="620" height="20" rx="4" fill="#8fd3ff"/><text x="632" y="15">All visitors · 270,154</text>
+          <rect y="26" width="141" height="20" rx="4" fill="#8fd3ff"/><text x="153" y="41">Viewed a product · 61,252</text>
+          <rect y="52" width="29" height="20" rx="4" fill="#8fd3ff"/><text x="41" y="67">Added to cart · 12,545</text>
+          <rect y="78" width="22" height="20" rx="4" fill="#8fd3ff"/><text x="34" y="93">Started checkout · 9,715</text>
+          <rect y="104" width="22" height="20" rx="4" fill="#8fd3ff"/><text x="34" y="119">Added shipping · 9,714</text>
+          <rect y="130" width="13" height="20" rx="4" fill="#ff5c8a"/><text x="25" y="145" fill="#ff9ab6" font-weight="700">Added payment · 5,751  (41% lost here)</text>
+          <rect y="156" width="10" height="20" rx="4" fill="#8fd3ff"/><text x="22" y="171">Purchased · 4,419</text>
+        </g>
+      </g>
+      <g transform="translate(880 50)" font-family="Hanken Grotesk,sans-serif">
+        <rect width="270" height="150" rx="16" fill="#0f3054" stroke="#1f4a75"/>
+        <text x="20" y="34" font-size="13" fill="#8fd3ff" font-weight="700">A/B TEST PLAN</text>
+        <text x="20" y="64" font-size="14" fill="#f3f8ff">A: current checkout</text>
+        <text x="20" y="88" font-size="14" fill="#f3f8ff">B: full total shown in cart</text>
+        <text x="20" y="116" font-size="13" fill="#cfe6ff">~1,500 users per group</text>
+        <text x="20" y="136" font-size="13" fill="#cfe6ff">~4 weeks · 59.2% baseline</text>
       </g>
     </svg>`,
     jarvis: `<svg class="art" viewBox="0 0 1200 240" aria-hidden="true">
@@ -409,6 +433,30 @@ footer{background:var(--deep);padding:22px max(5vw,16px);font-size:14px;color:va
       repo: "https://github.com/ayush-singh-pm/kisan-saathi"
     },
     {
+      art: "analytics",
+      wide: true,
+      name: "Product Analytics Case Study: Google Merchandise Store",
+      kind: "SQL · BigQuery · Funnel, retention & A/B test design",
+      quote: "Business question: where does the store lose the most potential customers, and what should the team fix first?",
+      did: [
+        "Acted as the store's PM and wrote SQL in BigQuery on Google's public GA4 sample data: 4.3 million events from 270,154 users over 92 days",
+        "Built the purchase funnel, then segmented it by device and traffic source to test my own guesses",
+        "Ran a weekly cohort retention analysis to see whether new visitors come back",
+        "Turned the findings into prioritised recommendations and an A/B test plan with a sample-size calculation"
+      ],
+      resultsTitle: "What the data showed",
+      results: [
+        "41% of users who entered shipping details left before payment: the most valuable leak, because these users were about to buy",
+        "The drop was the same on desktop, mobile and tablet, which ruled out my first guess that it was a mobile problem",
+        "94 to 97% of new visitors didn't return the next week, and December holiday shoppers came back about half as often",
+        "Paid ads brought the visitors least likely to buy (0.98%), while referral visitors bought almost twice as often (1.85%)"
+      ],
+      demo: "",
+      note: "Analysis on Google's obfuscated public sample data · limitations listed in the case study",
+      repo: "https://github.com/ayush-singh-pm/product-analytics-case-study",
+      repoLabel: "Case study, SQL & charts"
+    },
+    {
       art: "jarvis",
       wide: true,
       name: "Jarvis: personal AI agent for Windows",
@@ -436,8 +484,8 @@ footer{background:var(--deep);padding:22px max(5vw,16px);font-size:14px;color:va
     const list = a => `<ul>${a.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`;
     const did = `<div><h4>What I did</h4>${list(c.did)}</div>`;
     const res = `<div><h4>${esc(c.resultsTitle)}</h4>${list(c.results)}</div>`;
-    const links = (c.demo ? `<a class="btn main" href="${esc(c.demo)}">Try the live demo</a>` : `<span class="note">Runs locally on Windows · demo video coming soon</span>`)
-      + (c.repo ? `<a class="btn alt" href="${esc(c.repo)}">Case study &amp; PRD</a>` : "");
+    const links = (c.demo ? `<a class="btn main" href="${esc(c.demo)}">Try the live demo</a>` : `<span class="note">${esc(c.note || "Runs locally on Windows · demo video coming soon")}</span>`)
+      + (c.repo ? `<a class="btn alt" href="${esc(c.repo)}">${esc(c.repoLabel || "Case study & PRD")}</a>` : "");
     return `<article class="case${c.wide ? " wide" : ""}">${art[c.art]}
       <div class="body">
         <div><div class="kind">${esc(c.kind)}</div><h3>${esc(c.name)}</h3></div>
